@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "item": "rbmkdisplay:rbmk_term_screen",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "rbmkdisplay:rbmk_screen"
+    },
+    {
+      "item": "minecraft:repeater"
+    },
+    {
+      "item": "minecraft:iron_ingot"
+    }
+  ]
+}

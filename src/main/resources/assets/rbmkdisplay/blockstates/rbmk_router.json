@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "normal": { "model": "rbmkdisplay:block/rbmk_router" }
+  }
+}

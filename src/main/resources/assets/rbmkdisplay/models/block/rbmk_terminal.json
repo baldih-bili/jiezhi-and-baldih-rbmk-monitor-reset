@@ -1,0 +1,8 @@
+{
+  "parent": "block/orientable",
+  "textures": {
+    "top": "rbmkdisplay:blocks/rbmk_terminal_top",
+    "front": "rbmkdisplay:blocks/rbmk_terminal_front",
+    "side": "rbmkdisplay:blocks/rbmk_terminal_side"
+  }
+}

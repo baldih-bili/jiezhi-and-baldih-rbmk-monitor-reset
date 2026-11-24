@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=south,powered=false": {
+      "model": "rbmkdisplay:block/rbmk_screen_panel",
+      "y": 180
+    },
+    "facing=south,powered=true": {
+      "model": "rbmkdisplay:block/rbmk_screen_panel",
+      "y": 180
+    },
+    "facing=west,powered=false": {
+      "model": "rbmkdisplay:block/rbmk_screen_panel",
+      "y": 270
+    },
+    "facing=west,powered=true": {
+      "model": "rbmkdisplay:block/rbmk_screen_panel",
+      "y": 270
+    },
+    "facing=north,powered=false": {
+      "model": "rbmkdisplay:block/rbmk_screen_panel"
+    },
+    "facing=north,powered=true": {
+      "model": "rbmkdisplay:block/rbmk_screen_panel"
+    },
+    "facing=east,powered=false": {
+      "model": "rbmkdisplay:block/rbmk_screen_panel",
+      "y": 90
+    },
+    "facing=east,powered=true": {
+      "model": "rbmkdisplay:block/rbmk_screen_panel",
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "credit": "RBMK \u663e\u793a\u5c4f\uff08\u91cd\u7f6e\u7248\uff09\u81ea\u7814\u6a21\u578b \u2014\u2014 \u677f\u6bb5",
+  "textures": {
+    "panel": "rbmkdisplay:block/rbmk_screen_panel",
+    "particle": "rbmkdisplay:block/rbmk_screen_panel"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        14
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#panel"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#panel"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            2,
+            16
+          ],
+          "texture": "#panel"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            2,
+            16
+          ],
+          "texture": "#panel"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            2
+          ],
+          "texture": "#panel"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            2
+          ],
+          "texture": "#panel"
+        }
+      }
+    }
+  ]
+}

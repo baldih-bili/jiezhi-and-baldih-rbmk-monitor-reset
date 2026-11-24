@@ -1,0 +1,1 @@
+{"variants": { "facing=north": { "model": "rbmkdisplay:block/rbmk_terminal" }, "facing=south": { "model": "rbmkdisplay:block/rbmk_terminal", "y": 180 }, "facing=west": { "model": "rbmkdisplay:block/rbmk_terminal", "y": 270 }, "facing=east": { "model": "rbmkdisplay:block/rbmk_terminal", "y": 90 } } }

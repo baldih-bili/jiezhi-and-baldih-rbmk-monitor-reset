@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "item": "rbmkdisplay:rbmk_custom_real",
+    "count": 1
+  },
+  "ingredients": [
+    "rbmkdisplay:rbmk_custom",
+    "minecraft:redstone_block"
+  ]
+}
