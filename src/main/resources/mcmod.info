@@ -5,7 +5,7 @@
         "description": "§bRBMK 显示屏（重置版）§r —— 节枝特效工具 JiezhiMod 二次创作的重置版。\n\n监控屏体系彻底重写：TileEntitySpecialRenderer 全部移除，屏体结构改为自研方块模型（钛灰板段 + 吊梁，进区块静态网格），画面由自研世界渲染事件层（ScreenWorldRenderer）把 768×576 高清动态画面贴到模型板面——零 TESR、遮挡天然正确。\n\n功能与《RBMK 显示屏》18.1 一致：总览/热图/自定义/曲线四页屏、真实版（HE/FE 双源供电）、遥控器、终端/便携终端、报警灯、巡屏/聚合中控、曲线历史落盘（放置即自动记录）、审计日志、剪辑式部分导出（图形/视频）。\n\n命名空间为 rbmkdisplay，与旧版（jiezhirbmkmod）互不兼容：两者不可同装，存档不互通（物品同款同名、注册前缀不同）。\n\n§7原作者：树上的节枝（jiezhi），原作者主页 https://space.bilibili.com/3494363348863838，原作项目：节枝特效工具 JiezhiMod（DFC-Map-Creation-Tool）https://gitee.com/yi-sichen-jiezhi/DFC-Map-Creation-Tool。本作品脱胎于 JiezhiMod 二次创作；重置版渲染体系已全部重写为自研实现，MPL-2.0。§r\n\n/give rbmkdisplay:rbmk_screen —— 监控显示器（总览）；rbmk_monitor 热图；rbmk_custom 自定义；rbmk_graph 曲线；rbmk_remote 遥控器；rbmk_terminal 落地终端；rbmk_term_screen 终端大屏；rbmk_cycle_screen 轮播屏；各屏均有 _real 真实版。",
         "version": "18.1-reset",
         "mcversion": "1.12.2",
-        "url": "https://space.bilibili.com/3494363348863838",
+        "url": "https://baldih-bili.github.io/",
         "updateUrl": "",
         "authorList": [
             "树上的节枝",

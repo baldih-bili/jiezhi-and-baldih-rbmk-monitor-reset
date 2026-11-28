@@ -2,6 +2,10 @@
 
 Minecraft 1.12.2 Forge 模组 —— 《RBMK 显示屏》18.1 的**重置版**：监控屏渲染体系彻底重写，**TileEntitySpecialRenderer 全部移除**，命名空间独立（`rbmkdisplay`）。当前版本：**18.1-reset**。
 
+> **官网 / 下载中心**：<https://baldih-bili.github.io/>  
+> 收录两个版本线（原版线 RBMK 显示屏 / 重置版 RBMK 显示屏（重置版））的发行版、百科与署名说明。
+
+
 ## 原作与二次创作声明
 
 > **本作品脱胎于节枝特效工具 JiezhiMod 二次创作**；重置版已完全重写监控屏渲染体系，不再包含原作代码与资源。
